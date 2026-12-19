@@ -6,4 +6,3 @@ class Solution(object):
             if expected[i]!=heights[i]:
                 count+=1
         return count
-        
